@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react"
 import { useRouter } from "next/navigation";
 import { useMobile } from "./useMobile";
 
-const API_URL = "https://nomad-movies.nomadcoders.workers.dev/movies"; 
+const API_URL = "https://nomad-movies-2.nomadcoders.workers.dev/movies"; 
 
 export default function BannerM({ movies, title }) {
   const sliderRef = useRef(null);

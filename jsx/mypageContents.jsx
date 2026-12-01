@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, useCallback } from "react";
 import Link from "next/link";
 import { useMobile } from "./useMobile"; 
 
-const API_URL = "https://nomad-movies.nomadcoders.workers.dev/movies";
+const API_URL = "https://nomad-movies-2.nomadcoders.workers.dev/movies";
 
 export default function MyContentList() {
   const [wishList, setWishList] = useState([]);

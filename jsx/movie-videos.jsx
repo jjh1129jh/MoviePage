@@ -14,7 +14,7 @@ export default function MovieVideos({ id }) {
     return (
         <>
             {
-                videos.map((video) => (
+                videos.slice(0,8).map((video) => (
                     <iframe
                     className="w-full aspect-video my-6"
                     key={video.id}

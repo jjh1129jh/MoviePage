@@ -5,7 +5,7 @@ export const metadata = {
     title: "HOME",
 }
 
-export const API_URL = "http://nomad-movies.nomadcoders.workers.dev/movies"
+export const API_URL = "https://nomad-movies-2.nomadcoders.workers.dev/movies"
 
 async function delay(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
