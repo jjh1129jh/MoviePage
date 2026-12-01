@@ -138,7 +138,7 @@ export default function ContentsPlay({ movie }) {
                 </div>
             </div>
             <div>
-                <h1 className="mt-6 text-3xl font-bold">{movie.title}</h1>
+                <h1 className="mt-6 text-3xl font-bold select-text">{movie.title}</h1>
                 <h3 className="mt-4 flex items-center"><Star/>{movie.vote_average.toFixed(1)} <Dot/> {movie.release_date.slice(0,4)}</h3>
                 {
                     playSwitch

@@ -99,7 +99,7 @@ export default function MovieAdditional({id , children , children2}) {
                                             </div>
                                             <p className="text-[17px]">{comment.email.split('@')[0]}</p>
                                         </div>
-                                        <p className="mt-2 mb-4 keep-all">{comment.body.length > 100 ? comment.body.slice(0, 200) + "..." : comment.body}</p>
+                                        <p className="mt-2 mb-4 keep-all select-text">{comment.body.length > 100 ? comment.body.slice(0, 200) + "..." : comment.body}</p>
                                     </li>
                                 )
 

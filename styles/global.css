@@ -3,6 +3,8 @@
 body {
   background-color: #141414;
   color: white;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
 a {

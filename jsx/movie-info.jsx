@@ -24,7 +24,7 @@ export async function Overview({ id }) {
     return(
         <>
             <h3 className="mt-6 text-[18px] font-black">시놉시스</h3>
-            <p className="mt-2 mb-6 text-[16px]">{movie.overview}</p>
+            <p className="mt-2 mb-6 text-[16px] select-text">{movie.overview}</p>
             <div className="pt-4 border-t border-gray-700">
                 <p className="font-black text-[18px]">언어</p>
                 <p className="mt-2 text-[16px]">{movie.original_language.toUpperCase()}</p>
