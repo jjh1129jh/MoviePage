@@ -12,7 +12,9 @@ async function delay(ms) {
 }
 
 async function getMovies() {
-    const response = await fetch(API_URL);
+    const response = await fetch(API_URL, {
+        next: { revalidate: 86400 } // 24시간(하루)마다 캐시 갱신
+    });
     const json = await response.json();
     return json;
 }
